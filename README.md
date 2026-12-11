@@ -18,7 +18,8 @@ Data Engineer based in Vienna, building data platforms, analytics and AI tools.
 
 | Project | What it is |
 |---|---|
-| [Statvizor](https://statvizor.com) | Multi-tenant analytics platform with an on-premise SQL Server agent (NestJS, React, PostgreSQL) |
+| [Statvizor](https://github.com/AhmadSidaoui/statvizor) | Multi-tenant analytics platform with an on-premise SQL Server agent (NestJS, React, PostgreSQL). Live at [statvizor.com](https://statvizor.com) |
+| [MailGenie](https://github.com/AhmadSidaoui/MailGenie) | Job-application inbox analyzer with LLM classification and a 3D email sphere, for web and mobile. [Live demo](https://ahmadsidaoui.github.io/MailGenie/) |
 | [Virtual-Flow-Meter](https://github.com/AhmadSidaoui/Virtual-Flow-Meter) | Flow-rate estimation and pump optimization with machine learning and moving-horizon estimation (Python, Jupyter) |
 | [NexusFlow](https://github.com/AhmadSidaoui/NexusFlow) | Interactive knowledge-graph web app (React, Vite, Tailwind, Node.js) |
 | [Learning Journey](https://github.com/AhmadSidaoui/learning-journey) | My early Python, SQL and data analysis projects |
