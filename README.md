@@ -2,7 +2,7 @@
 
 Data Engineer based in Vienna, building data platforms, analytics and AI tools.
 
-- 🔧 **Now:** AI & Data at adapa, where I run internal AI and data projects
+- 🔧 **Now:** AI & Data Engineer, where I run internal AI and data projects
 - 🎓 **Next:** Master's in Artificial Intelligence at JKU Linz, starting 2027
 - 📊 **Before:** about 3 years as a Data Engineer, building data integration, QA/QC and analytics pipelines
 - 📝 **Research:** co-author of two papers on ML-driven production optimization and physics-informed reinforcement learning
